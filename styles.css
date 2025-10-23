@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Playwrite+DE+SAS:wght@100..400&family=Story+Script&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    background: #680a66;
+    font-family: "Story Script", sans-serif;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin: 30px;
+}
+
+.header img {
+    height: 50px;
+    border-radius: 50px;
+}
+
+.header a {
+    font-size: 20px;
+    cursor: pointer;
+    color: #ffff;
+}
+
+.header a:hover {
+    color: blueviolet;
+}
+
+
+.contaner {
+    display: flex;
+    margin-left: 100px;
+    align-items: center;
+    gap: 30px;
+    padding: 20px;
+}
+
+.contaner img {
+     width: 600px;
+    border-radius: 10px;
+}
+
+ .link-whatsapp {
+    height: 50px;
+    border-radius: 25px;
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+}
+
+
+.informaçao {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.texto h1 {
+    margin: 0 0 10px 0;
+    color: #09e727;
+    font-size: 35px;
+}
+
+.texto p {
+    margin: 0 0 15px 0;
+    font-size: 28px;
+    color: #ffff;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #db0808;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 20px;
+    transition: 
+    background-color 0.4s ease-in-out,
+    transform 0.4s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+}  
+
+
+button:hover {
+    background-color: #09e727;
+    transform: scale(1.15);
+}
